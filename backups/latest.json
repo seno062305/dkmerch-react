@@ -1,7 +1,7 @@
 {
-  "latestBackup": "2026-12-08",
-  "date": "2026-12-08",
-  "timestamp": "2026-12-08T08:52:08.561Z",
+  "latestBackup": "2026-12-09",
+  "date": "2026-12-09",
+  "timestamp": "2026-12-09T08:16:17.776Z",
   "tables": {
     "users": {
       "count": 7,
@@ -40,10 +40,10 @@
       "status": "ok"
     },
     "riderNotifications": {
-      "count": 5,
+      "count": 0,
       "status": "ok"
     }
   },
-  "totalRecords": 64,
+  "totalRecords": 59,
   "status": "success"
 }
